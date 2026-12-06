@@ -1,0 +1,40 @@
+# =====================================================================
+# Digilent NEXYS 3  -  Spartan-6 XC6SLX16-3CSG324
+# A verifier avec le "Nexys3 Reference Manual" / master UCF de Digilent
+# =====================================================================
+NET "clk" LOC = "V10" | IOSTANDARD = LVCMOS33;
+NET "clk" TNM_NET = "clk";
+TIMESPEC "TS_clk" = PERIOD "clk" 10 ns HIGH 50%;
+
+# Switches SW0..SW7
+NET "sw<0>" LOC = "T10"; NET "sw<1>" LOC = "T9";
+NET "sw<2>" LOC = "V9";  NET "sw<3>" LOC = "M8";
+NET "sw<4>" LOC = "N8";  NET "sw<5>" LOC = "U8";
+NET "sw<6>" LOC = "V8";  NET "sw<7>" LOC = "T5";
+
+# Boutons : btn0 = BTNL (entree), btn1 = BTNR (sortie),
+#           btn2 = BTNU (place suivante), btn3 = BTNS centre (reset)
+NET "btn<0>" LOC = "C4";
+NET "btn<1>" LOC = "D9";
+NET "btn<2>" LOC = "A8";
+NET "btn<3>" LOC = "B8";
+
+# LEDs LD0..LD7
+NET "led<0>" LOC = "U16"; NET "led<1>" LOC = "V16";
+NET "led<2>" LOC = "U15"; NET "led<3>" LOC = "V15";
+NET "led<4>" LOC = "M11"; NET "led<5>" LOC = "N11";
+NET "led<6>" LOC = "R11"; NET "led<7>" LOC = "T11";
+
+# Afficheurs 7 segments : seg<0>=CA ... seg<6>=CG, seg<7>=DP
+NET "seg<0>" LOC = "T17"; NET "seg<1>" LOC = "T18";
+NET "seg<2>" LOC = "U17"; NET "seg<3>" LOC = "U18";
+NET "seg<4>" LOC = "M14"; NET "seg<5>" LOC = "N14";
+NET "seg<6>" LOC = "L14"; NET "seg<7>" LOC = "M13";
+NET "an<0>"  LOC = "N16"; NET "an<1>"  LOC = "N15";
+NET "an<2>"  LOC = "P18"; NET "an<3>"  LOC = "P17";
+
+NET "sw<*>"  IOSTANDARD = LVCMOS33;
+NET "btn<*>" IOSTANDARD = LVCMOS33;
+NET "led<*>" IOSTANDARD = LVCMOS33;
+NET "seg<*>" IOSTANDARD = LVCMOS33;
+NET "an<*>"  IOSTANDARD = LVCMOS33;
